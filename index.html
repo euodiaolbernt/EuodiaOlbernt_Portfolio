@@ -152,6 +152,21 @@ section{padding:110px 0;position:relative}
 .quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.4;color:var(--text)}
 .quote blockquote::before{content:"\201C";display:block;font-size:4rem;line-height:.6;color:var(--blush);margin-bottom:12px}
 .quote cite{display:block;margin-top:16px;font-style:normal;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+.quote-row{display:grid;grid-template-columns:240px minmax(0,1fr) 240px;gap:48px;align-items:center;margin-top:80px}
+.quote-row .quote{margin:0 auto}
+.quote-row blockquote{text-wrap:balance}
+.quote-row .polaroid{position:relative;width:100%}
+.quote-row .polaroid img{height:auto;object-fit:cover}
+.quote-row .polaroid small{display:block;font-family:var(--sans);font-style:normal;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);margin-bottom:3px}
+.p-left{transform:rotate(-5deg)}
+.p-right{transform:rotate(4deg)}
+.p-left img{object-position:50% 75%}
+.p-right img{object-position:85% 50%}
+@media (max-width:980px){
+  .quote-row{grid-template-columns:repeat(2,minmax(0,240px));justify-content:center;gap:44px 28px}
+  .quote-row .quote{grid-column:1/-1;grid-row:1}
+}
+@media (max-width:560px){.quote-row{gap:36px 16px;margin-top:60px}}
 
 /* timeline */
 .tl-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px}
@@ -413,9 +428,13 @@ kbd{font-family:var(--sans);font-size:.7rem;padding:2px 7px;border-radius:6px;bo
       <div class="card why reveal"><span class="num">03</span><h3>Proven leader</h3><p>Led operations, finance and sponsorship teams across university events, including securing sponsorships that reduced projected expenditure by 50%.</p></div>
       <div class="card why reveal"><span class="num">04</span><h3>Adaptable learner</h3><p>Comfortable moving between BI, web, mobile, databases and networking. I pick up new tools quickly and approach every challenge with curiosity.</p></div>
     </div>
-    <div class="quote reveal">
-      <blockquote>Every dataset holds a decision. Every system holds a risk.<br>I uncover the first, defend against the second, and build technology people can trust.</blockquote>
-      <cite>Euodia Olbernt</cite>
+    <div class="quote-row reveal">
+      <figure class="polaroid p-left" data-lbsrc><img src="images/fyp-dissertation.jpg" width="720" height="1080" loading="lazy" alt="Euodia in the university library holding the bound final year project dissertation"><figcaption><small>Dissertation</small>My completed FYP</figcaption></figure>
+      <div class="quote">
+        <blockquote>Every dataset holds a decision. Every system holds a risk.<br>I uncover the first, defend against the second, and build technology people can trust.</blockquote>
+        <cite>Euodia Olbernt</cite>
+      </div>
+      <figure class="polaroid p-right" data-lbsrc><img src="images/fyp-viva.jpg" width="1080" height="810" loading="lazy" alt="Euodia beside the Information Technology department sign, holding a laptop showing the FYP viva presentation"><figcaption><small>Viva</small>After presenting my FYP</figcaption></figure>
     </div>
   </div>
 </section>
