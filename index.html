@@ -235,6 +235,13 @@ section{padding:110px 0;position:relative}
 .lead h4{font-family:var(--serif);font-size:1.3rem;font-weight:500;margin:4px 0 6px;line-height:1.2}
 .lead p{color:var(--muted);font-size:.86rem;font-weight:300}
 .award .lead-role{color:var(--gold)}
+.honours{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:56px}
+.honour{display:flex;gap:18px;padding:26px 28px}
+.honour-mark{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;border:1px solid var(--gold);color:var(--gold)}
+.honour-label{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.honour h4{font-family:var(--serif);font-size:1.3rem;font-weight:500;margin:4px 0 6px;line-height:1.2}
+.honour p{color:var(--muted);font-size:.86rem;font-weight:300}
+@media (max-width:820px){.honours{grid-template-columns:1fr;gap:16px}}
 .lead-uni{font-style:italic;color:var(--rose)!important;margin-bottom:4px;font-size:.84rem!important}
 
 /* contact */
@@ -469,13 +476,14 @@ kbd{font-family:var(--sans);font-size:.7rem;padding:2px 7px;border-radius:6px;bo
           <span class="tl-date">Sep 2023 — Dec 2026</span>
           <h4>Bachelor of Information Technology (Hons), Data Analytics</h4>
           <div class="tl-org">Universiti Teknologi PETRONAS</div>
-          <ul><li>Minor in Financial Management</li><li>Final Year Project: AI for Automated Cyber Threat Detection &amp; Legal Compliance Monitoring</li></ul>
+          <ul><li>Dean’s List, May 2025 semester</li><li>Minor in Financial Management</li><li>Final Year Project: AI for Automated Cyber Threat Detection &amp; Legal Compliance Monitoring</li></ul>
           <span class="gpa">CGPA 3.29</span>
         </div>
         <div class="tl-item">
           <span class="tl-date">Sep 2022 — Aug 2023</span>
           <h4>Foundation in Information Technology</h4>
           <div class="tl-org">Universiti Teknologi PETRONAS</div>
+          <ul><li>Dean’s List, Foundation, September 2022 semester</li></ul>
           <span class="gpa">CGPA 3.14</span>
         </div>
       </div>
@@ -507,6 +515,16 @@ kbd{font-family:var(--sans);font-size:.7rem;padding:2px 7px;border-radius:6px;bo
 <section id="leadership" style="background:var(--bg-2)">
   <div class="container">
     <div class="sec-head reveal"><div class="eyebrow">Beyond the Classroom</div><h2 class="sec-title">Leadership &amp; <em>Achievements</em></h2><p class="sec-sub">Experiences that shaped how I lead, communicate and deliver under pressure.</p></div>
+    <div class="honours reveal">
+      <div class="card honour">
+        <span class="honour-mark" aria-hidden="true">✦</span>
+        <div><span class="honour-label">Academic Award</span><h4>Dean’s List, May 2025 semester</h4><p>Recognised for strong academic performance during my Bachelor of Information Technology (Hons) in Data Analytics at Universiti Teknologi PETRONAS.</p></div>
+      </div>
+      <div class="card honour">
+        <span class="honour-mark" aria-hidden="true">✦</span>
+        <div><span class="honour-label">Academic Award</span><h4>Dean’s List, Foundation, September 2022 semester</h4><p>Recognised for strong academic performance in the first semester of my Foundation in Information Technology at Universiti Teknologi PETRONAS.</p></div>
+      </div>
+    </div>
     <div class="lead-grid" id="leadGrid"></div>
   </div>
 </section>
