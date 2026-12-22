@@ -362,6 +362,7 @@ kbd{font-family:var(--sans);font-size:.7rem;padding:2px 7px;border-radius:6px;bo
       <p class="lead reveal">I turn complex data into <strong>clear, confident decisions</strong>. With hands-on industry experience at <strong>Malaysia LNG (PETRONAS)</strong> and a strong foundation in analytics, business intelligence and cybersecurity, I am ready to bring precision, initiative and genuine care to your team from day one.</p>
       <div class="hero-cta reveal">
         <a href="#projects" class="btn btn-primary">Explore My Work <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a href="Euodia_Anak_Olbernt_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">View Resume <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg></a>
         <a href="#contact" class="btn btn-ghost">Let's Connect</a>
       </div>
       <div class="availability reveal"><span class="dot"></span>Graduating December 2026 &middot; Open to full-time opportunities</div>
@@ -720,6 +721,7 @@ const CMDS=[...["about","why","experience","skills","projects","leadership","con
  ...PROJECTS.map(p=>({l:p.title,h:"project",run:()=>{location.hash="projects";setTimeout(()=>openProject(p.id),400)}})),
  {l:"Switch light / dark mode",h:"action",run:()=>$("#themeBtn").click()},
  {l:"Copy email address",h:"action",run:()=>{navigator.clipboard?.writeText("euodiakumang@gmail.com");toast("Email copied")}},
+ {l:"View Resume",h:"link",run:()=>open("Euodia_Anak_Olbernt_Resume.pdf","_blank")},
  {l:"Open LinkedIn",h:"link",run:()=>open("https://www.linkedin.com/in/euodia-olbernt","_blank")}];
 let palSel=0,palRes=CMDS;
 function drawPal(){const q=$("#palInput").value.toLowerCase();palRes=CMDS.filter(c=>c.l.toLowerCase().includes(q));palSel=Math.min(palSel,Math.max(palRes.length-1,0));
